@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-31 — DEPLOYED to https://haadih.netlify.app
+- Merged `redesign` into `main` (fast-forward, be7aaf3) and pushed; Netlify published in ~40s. Live checks: all routes 200, 404 page, videos/images/resume served, cache headers active, sitemap 18 URLs, home video playing, dial working.
+- Note: Netlify injects its own "Powered by Netlify" HUD script (/.netlify/scripts/hud) — not from the site code.
+
 ## 2026-10-31 — Work pages: video + details only
 - Hid "About Work" and "Display" sections on work pages for now (data fields and styles kept for when content arrives).
 
