@@ -767,3 +767,9 @@ a:focus-visible {
   .commercial__grid { gap: 32px; }
   .page.commercial { padding-top: calc(var(--nav-h) + 32px); }
 }
+
+.commercial__more { margin-top: 24px; }
+.commercial__more summary { list-style: none; display: table; margin: 16px auto 24px; padding: 12px 24px; background: var(--lime); color: var(--on-accent); font-size: 16px; cursor: pointer; }
+.commercial__more summary::-webkit-details-marker { display: none; }
+.commercial__more summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.commercial__more[open] summary { display: none; }
