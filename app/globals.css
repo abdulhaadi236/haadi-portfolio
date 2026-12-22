@@ -387,6 +387,16 @@ a:focus-visible {
   position: absolute;
 }
 
+.work-choice__item--showreel {
+  left: min(calc(50% + 131px), calc(100% - 340px));
+  top: 120px;
+}
+
+.work-choice__item--showreel .block-title__square {
+  left: 44px;
+  top: -12px;
+}
+
 .work-choice__item--visual {
   left: max(16px, calc(50% - 431px));
   top: 266px;
@@ -646,6 +656,7 @@ a:focus-visible {
     top: auto;
   }
 
+  .work-choice__item--showreel,
   .work-choice__item--commercial {
     align-self: flex-end;
   }

@@ -7,6 +7,11 @@ export default function Work() {
   return (
     <main className="page work-choice">
       <h1 className="visually-hidden">Work</h1>
+      <Link href="/work/showreel" className="block-title work-choice__item work-choice__item--showreel">
+        <i className="block-title__square" aria-hidden="true" />
+        <span>Show</span>
+        <span>Reel</span>
+      </Link>
       <Link href="/work/visual-arts" className="block-title work-choice__item work-choice__item--visual">
         <i className="block-title__square" aria-hidden="true" />
         <span>Visual</span>
