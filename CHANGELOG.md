@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-22 — Commercial page (not deployed)
+- Replaced "In production" with a project grid in two sections: 3D & Motion (Mous, three models) and Painting & Design (digital paintings, style frames, film poster painting).
+- Project pages with images, video, details, Behance link and an optional PDF link.
+- Phone, Headset and Switch still need images.
+
 ## 2026-10-31 — DEPLOYED to https://haadih.netlify.app
 - Merged `redesign` into `main` (fast-forward, be7aaf3) and pushed; Netlify published in ~40s. Live checks: all routes 200, 404 page, videos/images/resume served, cache headers active, sitemap 18 URLs, home video playing, dial working.
 - Note: Netlify injects its own "Powered by Netlify" HUD script (/.netlify/scripts/hud) — not from the site code.
