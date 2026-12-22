@@ -773,3 +773,4 @@ a:focus-visible {
 .commercial__more summary::-webkit-details-marker { display: none; }
 .commercial__more summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .commercial__more[open] summary { display: none; }
+.commercial__gallery img:only-child { grid-column: 1 / -1; }
