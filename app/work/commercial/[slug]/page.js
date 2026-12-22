@@ -44,6 +44,19 @@ export default function CommercialProject({ params }) {
   return (
     <main className="page work-detail">
       <div className="work-detail__inner">
+        {p.youtube?.map((y) => (
+          <figure key={y.id} className="commercial__youtube">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${y.id}?rel=0`}
+              title={y.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              loading="lazy"
+            />
+            <figcaption>{y.title}</figcaption>
+          </figure>
+        ))}
         {loops.map(video)}
         {gallery(p.images.slice(0, PREVIEW), 0)}
         {(films.length > 0 || p.images.length > PREVIEW) && (
@@ -53,7 +66,7 @@ export default function CommercialProject({ params }) {
             {gallery(p.images.slice(PREVIEW), PREVIEW)}
           </details>
         )}
-        {!p.images.length && !p.videos && <div className="commercial__empty">Images to come</div>}
+        {!p.images.length && !p.videos && !p.youtube && <div className="commercial__empty">Images to come</div>}
         <dl className="work-detail__meta">
           <div><dt>Title :</dt><dd>{p.title}</dd></div>
           {p.kind && <div><dt>Type :</dt><dd>{p.kind}</dd></div>}

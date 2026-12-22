@@ -774,3 +774,6 @@ a:focus-visible {
 .commercial__more summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .commercial__more[open] summary { display: none; }
 .commercial__gallery img:only-child { grid-column: 1 / -1; }
+.commercial__youtube { margin-bottom: 32px; }
+.commercial__youtube iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #d9d9d9; }
+.commercial__youtube figcaption { margin-top: 12px; font-size: 16px; }

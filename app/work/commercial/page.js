@@ -14,7 +14,7 @@ export default function Commercial() {
             {commercial.filter((p) => p.section === section).map((p) => (
               <li key={p.slug}>
                 <Link href={`/work/commercial/${p.slug}`} className="commercial__card">
-                  {p.images[0] ? <img src={p.images[0]} alt="" loading="lazy" /> : <div className="commercial__empty">Image to come</div>}
+                  {p.cover || p.images[0] ? <img src={p.cover || p.images[0]} alt="" loading="lazy" /> : <div className="commercial__empty">Image to come</div>}
                   <span>{p.title}</span>
                 </Link>
               </li>

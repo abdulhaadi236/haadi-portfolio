@@ -4,6 +4,14 @@
 export const commercial = [
   {
     section: '3D & Motion',
+    title: 'Tribeca Festival Trailers — 2026', slug: 'tribeca', kind: 'Freelance', year: '2026',
+    summary: 'Three animated trailers for two artists\' sound works presented at Tribeca Festival, made as an experimental blend of 2D and 3D animation.',
+    cover: 'https://i.ytimg.com/vi/mMOhakVtME8/maxresdefault.jpg',
+    youtube: [{ id: 'mMOhakVtME8', title: 'Caterpillar' }, { id: 'aT3Hdu6Xumo', title: 'Cotton King' }, { id: '1TJ0oIe_G88', title: 'Unknown' }],
+    images: [],
+  },
+  {
+    section: '3D & Motion',
     title: 'Commercial 3D — Mous', slug: 'mous', kind: 'Professional work at Mous',
     summary: 'At Mous, I produced 3D product renders and short animations for use in marketing campaigns and digital platforms. My work focused on translating product features into clear, visually engaging imagery while maintaining brand consistency and production efficiency.',
     tools: 'Blender, Rhinoceros, Substance 3D Designer, Photoshop, Premiere Pro',
