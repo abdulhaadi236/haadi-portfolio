@@ -7,6 +7,18 @@ export default function Commercial() {
   return (
     <main className="page commercial">
       <h1 className="visually-hidden">Commercial Work</h1>
+      <section className="commercial__section">
+        <h2 className="commercial__heading">Showreel</h2>
+        <div className="commercial__reel work-detail__video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/jKV_FKID8Zk?rel=0"
+            title="Abdul Haadi showreel"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      </section>
       {[...new Set(commercial.map((p) => p.section))].map((section) => (
         <section key={section} className="commercial__section">
           <h2 className="commercial__heading">{section}</h2>

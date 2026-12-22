@@ -788,3 +788,4 @@ a:focus-visible {
 .commercial__youtube { margin-bottom: 32px; }
 .commercial__youtube iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #d9d9d9; }
 .commercial__youtube figcaption { margin-top: 12px; font-size: 16px; }
+.commercial__reel { width: min(855px, 100% - 32px); margin: 0 auto; }
