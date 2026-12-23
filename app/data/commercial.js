@@ -12,8 +12,8 @@ export const commercial = [
   },
   {
     section: '3D & Motion',
-    title: 'Commercial 3D — Mous', slug: 'mous', kind: 'Professional work at Mous',
-    summary: 'At Mous, I produced 3D product renders and short animations for use in marketing campaigns and digital platforms. My work focused on translating product features into clear, visually engaging imagery while maintaining brand consistency and production efficiency.',
+    title: 'Commercial 3D — Mous', slug: 'mous', kind: 'Selected work as Senior 3D Generalist at Mous',
+    summary: 'These are selected pieces from my work as a Senior 3D Generalist at Mous, not commissioned projects. At Mous, I produced 3D product renders and short animations for use in marketing campaigns and digital platforms. My work focused on translating product features into clear, visually engaging imagery while maintaining brand consistency and production efficiency.',
     tools: 'Blender, Rhinoceros, Substance 3D Designer, Photoshop, Premiere Pro',
     behance: 'https://www.behance.net/gallery/243419125/Commercial-3D-Mous',
     videos: [
