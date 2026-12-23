@@ -5,15 +5,17 @@ export function generateStaticParams() {
   return commercial.map((p) => ({ slug: p.slug }))
 }
 
-export function generateMetadata({ params }) {
-  const p = commercial.find((c) => c.slug === params.slug)
+export async function generateMetadata({ params }) {
+  const { slug } = await params
+  const p = commercial.find((c) => c.slug === slug)
   return p ? { title: p.title } : {}
 }
 
 const PREVIEW = 4
 
-export default function CommercialProject({ params }) {
-  const p = commercial.find((c) => c.slug === params.slug)
+export default async function CommercialProject({ params }) {
+  const { slug } = await params
+  const p = commercial.find((c) => c.slug === slug)
   if (!p) notFound()
 
   // A short preview first (looping clips and a few images); the rest opens on request

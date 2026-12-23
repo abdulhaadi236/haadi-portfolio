@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-export const metadata = { title: 'Page not found' }
+export const metadata = { title: 'Page not found', alternates: { canonical: null } }
 
 // 404, in the same block-title style as the In production page
 export default function NotFound() {

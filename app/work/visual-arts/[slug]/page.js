@@ -6,15 +6,17 @@ export function generateStaticParams() {
   return works.map((work) => ({ slug: work.slug }))
 }
 
-export function generateMetadata({ params }) {
-  const work = works.find((w) => w.slug === params.slug)
+export async function generateMetadata({ params }) {
+  const { slug } = await params
+  const work = works.find((w) => w.slug === slug)
   return work ? { title: work.title } : {}
 }
 
 const youtubeId = (url) => url.split('/').pop().split('?')[0]
 
-export default function WorkPage({ params }) {
-  const work = works.find((w) => w.slug === params.slug)
+export default async function WorkPage({ params }) {
+  const { slug } = await params
+  const work = works.find((w) => w.slug === slug)
   if (!work) notFound()
 
   return (

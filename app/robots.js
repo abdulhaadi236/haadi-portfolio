@@ -1,7 +1,9 @@
-// https://haadih.netlify.app/robots.txt
+import { SITE_URL } from './site'
+
+// /robots.txt
 export default function robots() {
   return {
     rules: { userAgent: '*', allow: '/' },
-    sitemap: 'https://haadih.netlify.app/sitemap.xml',
+    sitemap: `${SITE_URL}/sitemap.xml`,
   }
 }

@@ -1,6 +1,7 @@
 import { Montserrat } from 'next/font/google'
 import SiteNav from './components/SiteNav'
 import './globals.css'
+import { SITE_URL } from './site'
 
 const montserrat = Montserrat({
   subsets: ['latin'],
@@ -11,7 +12,9 @@ const montserrat = Montserrat({
 const description = 'Visual artist working in video and animation, based between Lahore and Richmond, Virginia.'
 
 export const metadata = {
-  metadataBase: new URL('https://haadih.netlify.app'),
+  metadataBase: new URL(SITE_URL),
+  // Each page names its own address as the official one
+  alternates: { canonical: './' },
   title: {
     default: 'Abdul Haadi — Visual Artist',
     template: '%s — Abdul Haadi',
@@ -41,8 +44,8 @@ const person = {
   name: 'Abdul Haadi',
   jobTitle: 'Visual Artist',
   description,
-  url: 'https://haadih.netlify.app',
-  image: 'https://haadih.netlify.app/images/profile.jpg',
+  url: SITE_URL,
+  image: `${SITE_URL}/images/profile.jpg`,
   sameAs: ['https://www.instagram.com/fromhaadi/', 'https://www.youtube.com/@abdulhaadi236'],
 }
 

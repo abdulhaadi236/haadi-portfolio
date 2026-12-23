@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22 — haadih.com and security
+- Site address in link previews, sitemap, robots and canonical tags is now https://haadih.com (`app/site.js`).
+- Upgraded Next.js 14 → 16.5.3 and React 18 → 19 to clear known security advisories.
+- Removed the résumé download from the About page for now (PDF kept locally in `Document/`).
+- Added browser security headers; turned off the unused image resizer and the `x-powered-by` header.
+
 ## 2026-12-22 — Commercial work and Showreel
 - Replaced "In production" with projects in two sections: 3D & Motion (Tribeca trailers, Mous, three models) and Painting & Design.
 - Project pages show a short preview, then "See the full project"; each older project links to Behance.

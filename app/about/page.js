@@ -44,11 +44,6 @@ export default function About() {
             Commonwealth University.
           </p>
         </div>
-
-        <a className="about__resume" href="/documents/Abdul_Haadi_Resume.pdf" download>
-          <i className="hover-square" aria-hidden="true" />
-          <span>Download Resume</span>
-        </a>
       </div>
     </main>
   )
