@@ -37,6 +37,12 @@ export default async function WorkPage({ params }) {
             <dt>Title :</dt>
             <dd>{work.title}</dd>
           </div>
+          {work.year && (
+            <div>
+              <dt>Year :</dt>
+              <dd>{work.year}</dd>
+            </div>
+          )}
           <div>
             <dt>Medium :</dt>
             <dd>{work.medium}</dd>
@@ -47,8 +53,11 @@ export default async function WorkPage({ params }) {
           </div>
         </dl>
 
-        {/* "About Work" and "Display" sections (Figma) are hidden until their text and images
-            are supplied — fields are ready in app/data/works.js; styles in globals.css */}
+        {work.about.length > 0 && (
+          <div className="work-detail__section">
+            {work.about.map((text) => <p key={text}>{text}</p>)}
+          </div>
+        )}
       </div>
     </main>
   )

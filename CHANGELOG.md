@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22 — Descriptions
+- Added descriptions to the showreel and ten artwork pages, with year, medium and duration; named the Signal Hill podcast on the Tribeca page.
+
 ## 2026-12-22 — haadih.com and security
 - Site address in link previews, sitemap, robots and canonical tags is now https://haadih.com (`app/site.js`).
 - Upgraded Next.js 14 → 16.5.3 and React 18 → 19 to clear known security advisories.

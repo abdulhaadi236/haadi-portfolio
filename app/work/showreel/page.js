@@ -14,6 +14,12 @@ export default function Showreel() {
             allowFullScreen
           />
         </div>
+        <div className="work-detail__section">
+          <p>
+            The showreel brings together the artist’s visual art, commissioned and commercial work. The first
+            half presents the visual art, and the second half presents the commissioned and commercial work.
+          </p>
+        </div>
       </div>
     </main>
   )

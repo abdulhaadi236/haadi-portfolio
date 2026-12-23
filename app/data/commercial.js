@@ -5,7 +5,7 @@ export const commercial = [
   {
     section: '3D & Motion',
     title: 'Tribeca Festival Trailers — 2026', slug: 'tribeca', kind: 'Commissioned by Tribeca Festival', year: '2026',
-    summary: 'Commissioned by Tribeca Festival. I created the entire animation for these three trailers, an experimental blend of 2D and 3D animation.',
+    summary: 'Commissioned by Tribeca Festival. I created the entire animation for these three trailers for the Signal Hill podcast, an experimental blend of 2D and 3D animation.',
     cover: 'https://i.ytimg.com/vi/mMOhakVtME8/maxresdefault.jpg',
     youtube: [{ id: 'mMOhakVtME8', title: 'Caterpillar' }, { id: 'aT3Hdu6Xumo', title: 'Cotton King' }, { id: '1TJ0oIe_G88', title: 'Unknown' }],
     images: [],
